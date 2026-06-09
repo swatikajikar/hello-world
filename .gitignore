@@ -1,0 +1,10 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Git_Practice/.vs/Git_Practice
+/Git_Practice/bin/Debug/net9.0
+/Git_Practice/obj
+/bin/Debug/net9.0
+/obj
+/.vs
